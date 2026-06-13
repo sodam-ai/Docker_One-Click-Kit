@@ -1,0 +1,19 @@
+# 키트 런타임 산출물
+install-state.txt
+*.log
+logs/
+
+# 다운로드 임시 설치파일(혹시 폴더 안에 받을 경우)
+DockerDesktopInstaller.exe
+*.tmp
+
+# Windows 잡파일
+Thumbs.db
+desktop.ini
+
+# 도구 부산물
+.omc/
+.remember/
+.browser-pilot/
+.complexity-log.md
+.todos-report.md/

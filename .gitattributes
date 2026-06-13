@@ -1,0 +1,6 @@
+# 인코딩/줄바꿈 보존 (clone 후에도 한글·동작 안 깨지게)
+* text=auto
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.md  text eol=lf
+*.txt text eol=lf
