@@ -1,0 +1,11 @@
+﻿# Docker 원클릭 키트 - 앱 목록 (레시피)
+# 형식:  이름 | 설명 | 이미지 | 포트 | 저장(여러개는 쉼표) | 설정(여러개는 쉼표) | 주소
+# 예:    nginx | 웹서버 | nginx | 8080:80 |  |  | http://localhost:8080
+# 안 쓰는 칸은 비워두세요. 줄 맨 앞 #은 설명(무시). 한 줄이 앱 하나.
+nginx | 웹서버 맛보기 (가장 가벼움) | nginx | 8080:80 |  |  | http://localhost:8080
+Portainer | 도커를 마우스로 관리하는 웹 화면 | portainer/portainer-ce:latest | 9000:9000 | /var/run/docker.sock:/var/run/docker.sock,portainer_data:/data |  | http://localhost:9000
+n8n | 노코드 자동화 도구 | n8nio/n8n | 5678:5678 | n8n_data:/home/node/.n8n |  | http://localhost:5678
+code-server | 브라우저 속 VS Code (비번 docker) | codercom/code-server:latest | 8443:8080 | codeserver_data:/home/coder | PASSWORD=docker | http://localhost:8443
+PostgreSQL | 개발용 데이터베이스 (브라우저 없음) | postgres:16 | 5432:5432 | pg_data:/var/lib/postgresql/data | POSTGRES_PASSWORD=docker | 
+Uptime Kuma | 사이트가 살아있나 감시 | louislam/uptime-kuma:1 | 3001:3001 | uptimekuma_data:/app/data |  | http://localhost:3001
+wordpress |  | wordpress |  |  |  | 
